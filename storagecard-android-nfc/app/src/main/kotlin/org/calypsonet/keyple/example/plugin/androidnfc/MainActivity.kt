@@ -1,14 +1,15 @@
-/* **************************************************************************************
+/* ******************************************************************************
  * Copyright (c) 2025 Calypso Networks Association https://calypsonet.org/
  *
- * Access, distribution and usage restricted to effective members of the Calypso Networks
- * Association.
+ * See the NOTICE file(s) distributed with this work for additional information
+ * regarding copyright ownership.
  *
- * This program and the accompanying materials are made available under the terms of the
- * CNAML - (Calypso Networks Association Member License).
+ * This program and the accompanying materials are made available under the
+ * terms of the BSD 3-Clause License which is available at
+ * https://opensource.org/licenses/BSD-3-Clause.
  *
- * SPDX-License-Identifier: LicenseRef-CNAML
- ************************************************************************************** */
+ * SPDX-License-Identifier: BSD-3-Clause
+ ****************************************************************************** */
 @file:Suppress("UNNECESSARY_SAFE_CALL")
 
 package org.calypsonet.keyple.example.plugin.androidnfc
@@ -135,8 +136,8 @@ class MainActivity :
                         activity = this,
                         apduInterpreterFactory = ApduInterpreterFactoryProvider.provideFactory(),
                         keyProvider = MifareClassicKeyProvider(),
-                    )
-                )
+                    ),
+                ),
             )
 
     // init card reader
@@ -217,7 +218,7 @@ class MainActivity :
       addMessage(MessageType.EVENT, "Card matched")
       val selectionsResult =
           cardSelectionManager.parseScheduledCardSelectionsResponse(
-              cardReaderEvent.scheduledCardSelectionsResponse
+              cardReaderEvent.scheduledCardSelectionsResponse,
           )
       val card = selectionsResult.activeSmartCard
       when (card) {
@@ -269,7 +270,7 @@ class MainActivity :
 
     val efEnvironmentHolder =
         HexUtil.toHex(
-            calypsoCard.getFileBySfi(CalypsoConstants.SFI_EnvironmentAndHolder).data.content
+            calypsoCard.getFileBySfi(CalypsoConstants.SFI_EnvironmentAndHolder).data.content,
         )
 
     val eventLog =
