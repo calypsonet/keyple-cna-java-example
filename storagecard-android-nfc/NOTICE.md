@@ -17,11 +17,24 @@ source code repository logs.
 ## Declared Project Licenses
 
 This program and the accompanying materials are made available under the terms
-of the Eclipse Public License v. 2.0 which is available at
-http://www.eclipse.org/org/documents/epl-2.0/EPL-2.0.html
+of the BSD 3-Clause License which is available at
+https://opensource.org/licenses/BSD-3-Clause.
 
-SPDX-License-Identifier: EPL-2.0
+SPDX-License-Identifier: BSD-3-Clause
    
 ## Third-party Content
 
-No third-party content.
+This project uses the following third-party dependencies:
+
+* AndroidX AppCompat
+* AndroidX Material
+* AndroidX ConstraintLayout
+* AndroidX Activity KTX
+* AndroidX Fragment KTX
+* Kotlin Coroutines
+* SLF4J
+* slf4j-timber
+* Timber
+
+The project also uses the Keyple libraries declared in `app/build.gradle.kts`
+and the local StorageCard libraries stored in `app/libs`.
